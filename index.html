@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revelar</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Revelar código hexadecimal</h1>
+        <p class="description">Revela o código hexadecimal</p>
+        
+        <div class="converter">
+            <div class="input-group">
+                <label for="conversionType">Código Hexadecimal</label>
+                <input type="text" id="input" placeholder="Ex: 48656C6C6F20576F726C64">
+            </div>
+            
+            <button id="convertBtn" onclick="revelar()">Converter</button>
+            
+            <div class="result">
+                <h3>Resultado</h3>
+                <div id="resultContent" class="result-content">
+                <p id="resultado"></p>
+                </div>
+            </div>
+            
+            <div id="errorMessage" class="error"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
